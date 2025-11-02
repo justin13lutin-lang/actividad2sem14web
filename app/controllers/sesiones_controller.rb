@@ -1,5 +1,6 @@
 class SesionesController < ApplicationController
-  def new; end
+  def new
+  end
 
   def create
     usuario = Usuario.find_by(email: params[:email])
@@ -14,6 +15,6 @@ class SesionesController < ApplicationController
 
   def destroy
     reset_session
-    redirect_to root_path, notice: 'Sesión cerrada'
+    redirect_to login_path, notice: 'Sesión cerrada'
   end
 end

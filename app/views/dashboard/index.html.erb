@@ -1,0 +1,4 @@
+<h1>Bienvenido, <%= current_user.nombre %>!</h1>
+<p>Has iniciado sesión correctamente.</p>
+
+<%= button_to "Cerrar sesión", logout_path, method: :delete %>

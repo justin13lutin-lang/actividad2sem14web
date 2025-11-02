@@ -1,4 +1,4 @@
-class CreateUsuarios < ActiveRecord::Migration[8.0]
+class CreateUsuarios < ActiveRecord::Migration[7.0]
   def change
     create_table :usuarios do |t|
       t.string :nombre
@@ -9,3 +9,4 @@ class CreateUsuarios < ActiveRecord::Migration[8.0]
     end
   end
 end
+

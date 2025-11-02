@@ -1,9 +1,18 @@
 <h1>Iniciar sesión</h1>
+
+<% if flash[:notice] %>
+  <p style="color: green;"><%= flash[:notice] %></p>
+<% end %>
+
+<% if flash[:alert] %>
+  <p style="color: red;"><%= flash[:alert] %></p>
+<% end %>
+
 <%= form_with url: sesiones_path, local: true do |form| %>
-  <%= form.label :email %>
+  <%= form.label :email %><br>
   <%= form.email_field :email %><br>
 
-  <%= form.label :password %>
+  <%= form.label :password %><br>
   <%= form.password_field :password %><br>
 
   <%= form.submit "Ingresar" %>

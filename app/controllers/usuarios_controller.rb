@@ -1,4 +1,3 @@
-# app/controllers/usuarios_controller.rb
 class UsuariosController < ApplicationController
   def new
     @usuario = Usuario.new
@@ -20,4 +19,3 @@ class UsuariosController < ApplicationController
     params.require(:usuario).permit(:nombre, :email, :password, :password_confirmation)
   end
 end
-
