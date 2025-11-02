@@ -1,0 +1,10 @@
+<h1>Iniciar sesión</h1>
+<%= form_with url: sesiones_path, local: true do |form| %>
+  <%= form.label :email %>
+  <%= form.email_field :email %><br>
+
+  <%= form.label :password %>
+  <%= form.password_field :password %><br>
+
+  <%= form.submit "Ingresar" %>
+<% end %>

@@ -1,0 +1,16 @@
+<h1>Registro</h1>
+<%= form_with model: @usuario, local: true do |form| %>
+  <%= form.label :nombre %>
+  <%= form.text_field :nombre %><br>
+
+  <%= form.label :email %>
+  <%= form.email_field :email %><br>
+
+  <%= form.label :password %>
+  <%= form.password_field :password %><br>
+
+  <%= form.label :password_confirmation %>
+  <%= form.password_field :password_confirmation %><br>
+
+  <%= form.submit "Registrarse" %>
+<% end %>
